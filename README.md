@@ -1,5 +1,7 @@
 # 大家来抢钱 · 高清网页复刻版
 
+**Play in your browser:** <https://terbiume65.github.io/cashcatcher-web/>
+
 ![Title](docs/title.png)
 
 ![Board](docs/board.png)
