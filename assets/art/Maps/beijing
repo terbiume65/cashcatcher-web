@@ -1,0 +1,1624 @@
+<GameLevel MapName="beijing" CurrentPlayer="0" CurrentRound="1">
+  <MapInfo>
+    <JailExit x="12" y="11" />
+    <HospitalExit x="29" y="28" />
+    <PlayerStarts>
+      <Coord2D x="13" y="10" />
+      <Coord2D x="28" y="10" />
+      <Coord2D x="7" y="20" />
+      <Coord2D x="13" y="29" />
+      <Coord2D x="28" y="29" />
+      <Coord2D x="34" y="20" />
+    </PlayerStarts>
+  </MapInfo>
+  <Grids>
+    <Grid x="17" y="6">
+      <Neighbours>
+        <Coord2D x="18" y="6" />
+        <Coord2D x="17" y="7" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="7">
+      <Neighbours>
+        <Coord2D x="17" y="6" />
+        <Coord2D x="17" y="8" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="8">
+      <Neighbours>
+        <Coord2D x="17" y="7" />
+        <Coord2D x="17" y="9" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="18" y="8" Section="五道口" BasePrice="1200" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="9">
+      <Neighbours>
+        <Coord2D x="17" y="8" />
+        <Coord2D x="17" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="18" y="9" Section="五道口" BasePrice="1200" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="10">
+      <Neighbours>
+        <Coord2D x="16" y="10" />
+        <Coord2D x="18" y="10" />
+        <Coord2D x="17" y="9" />
+        <Coord2D x="17" y="11" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="11">
+      <Neighbours>
+        <Coord2D x="17" y="10" />
+        <Coord2D x="17" y="12" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="12">
+      <Neighbours>
+        <Coord2D x="17" y="11" />
+        <Coord2D x="17" y="13" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="18" y="12" Section="新街口" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="13">
+      <Neighbours>
+        <Coord2D x="17" y="12" />
+        <Coord2D x="17" y="14" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="18" y="13" Section="新街口" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="14">
+      <Neighbours>
+        <Coord2D x="17" y="13" />
+        <Coord2D x="17" y="15" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="18" y="14" Section="新街口" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="15">
+      <Neighbours>
+        <Coord2D x="17" y="14" />
+        <Coord2D x="17" y="16" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="18" y="15" Section="新街口" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="16">
+      <Neighbours>
+        <Coord2D x="17" y="15" />
+        <Coord2D x="17" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="17">
+      <Neighbours>
+        <Coord2D x="16" y="17" />
+        <Coord2D x="18" y="17" />
+        <Coord2D x="17" y="16" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="6">
+      <Neighbours>
+        <Coord2D x="17" y="6" />
+        <Coord2D x="19" y="6" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="19" y="6">
+      <Neighbours>
+        <Coord2D x="18" y="6" />
+        <Coord2D x="20" y="6" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="19" y="7" Section="科荟路" BasePrice="800" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="20" y="6">
+      <Neighbours>
+        <Coord2D x="19" y="6" />
+        <Coord2D x="21" y="6" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="20" y="7" Section="科荟路" BasePrice="800" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="21" y="6">
+      <Neighbours>
+        <Coord2D x="20" y="6" />
+        <Coord2D x="22" y="6" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="21" y="7" Section="科荟路" BasePrice="800" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="22" y="6">
+      <Neighbours>
+        <Coord2D x="21" y="6" />
+        <Coord2D x="23" y="6" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="22" y="7" Section="科荟路" BasePrice="800" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="6">
+      <Neighbours>
+        <Coord2D x="22" y="6" />
+        <Coord2D x="24" y="6" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="24" y="6">
+      <Neighbours>
+        <Coord2D x="23" y="6" />
+        <Coord2D x="24" y="7" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="24" y="7">
+      <Neighbours>
+        <Coord2D x="24" y="6" />
+        <Coord2D x="24" y="8" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="24" y="8">
+      <Neighbours>
+        <Coord2D x="24" y="7" />
+        <Coord2D x="24" y="9" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="23" y="8" Section="小营" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="9">
+      <Neighbours>
+        <Coord2D x="24" y="8" />
+        <Coord2D x="24" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="23" y="9" Section="小营" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="10">
+      <Neighbours>
+        <Coord2D x="23" y="10" />
+        <Coord2D x="25" y="10" />
+        <Coord2D x="24" y="9" />
+        <Coord2D x="24" y="11" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="11">
+      <Neighbours>
+        <Coord2D x="24" y="10" />
+        <Coord2D x="24" y="12" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="12">
+      <Neighbours>
+        <Coord2D x="24" y="11" />
+        <Coord2D x="24" y="13" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="23" y="12" Section="和平里" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="13">
+      <Neighbours>
+        <Coord2D x="24" y="12" />
+        <Coord2D x="24" y="14" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="23" y="13" Section="和平里" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="14">
+      <Neighbours>
+        <Coord2D x="24" y="13" />
+        <Coord2D x="24" y="15" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="23" y="14" Section="和平里" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="15">
+      <Neighbours>
+        <Coord2D x="24" y="14" />
+        <Coord2D x="24" y="16" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="23" y="15" Section="和平里" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="16">
+      <Neighbours>
+        <Coord2D x="24" y="15" />
+        <Coord2D x="24" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="17">
+      <Neighbours>
+        <Coord2D x="23" y="17" />
+        <Coord2D x="25" y="17" />
+        <Coord2D x="24" y="16" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="10">
+      <Neighbours>
+        <Coord2D x="13" y="10" />
+        <Coord2D x="12" y="11" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="13" y="10">
+      <Neighbours>
+        <Coord2D x="12" y="10" />
+        <Coord2D x="14" y="10" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="14" y="10">
+      <Neighbours>
+        <Coord2D x="13" y="10" />
+        <Coord2D x="15" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="14" y="11" Section="学院路" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="15" y="10">
+      <Neighbours>
+        <Coord2D x="14" y="10" />
+        <Coord2D x="16" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="15" y="11" Section="学院路" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="16" y="10">
+      <Neighbours>
+        <Coord2D x="15" y="10" />
+        <Coord2D x="17" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="16" y="11" Section="学院路" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="10">
+      <Neighbours>
+        <Coord2D x="17" y="10" />
+        <Coord2D x="19" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="19" y="10">
+      <Neighbours>
+        <Coord2D x="18" y="10" />
+        <Coord2D x="20" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="19" y="11" Section="北辰路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="20" y="10">
+      <Neighbours>
+        <Coord2D x="19" y="10" />
+        <Coord2D x="21" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="20" y="11" Section="北辰路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="21" y="10">
+      <Neighbours>
+        <Coord2D x="20" y="10" />
+        <Coord2D x="22" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="21" y="11" Section="北辰路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="22" y="10">
+      <Neighbours>
+        <Coord2D x="21" y="10" />
+        <Coord2D x="23" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="22" y="11" Section="北辰路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="10">
+      <Neighbours>
+        <Coord2D x="22" y="10" />
+        <Coord2D x="24" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="25" y="10">
+      <Neighbours>
+        <Coord2D x="24" y="10" />
+        <Coord2D x="26" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="25" y="11" Section="望京" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="26" y="10">
+      <Neighbours>
+        <Coord2D x="25" y="10" />
+        <Coord2D x="27" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="26" y="11" Section="望京" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="27" y="10">
+      <Neighbours>
+        <Coord2D x="26" y="10" />
+        <Coord2D x="28" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="27" y="11" Section="望京" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="28" y="10">
+      <Neighbours>
+        <Coord2D x="27" y="10" />
+        <Coord2D x="29" y="10" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="10">
+      <Neighbours>
+        <Coord2D x="28" y="10" />
+        <Coord2D x="29" y="11" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="11">
+      <Neighbours>
+        <Coord2D x="29" y="10" />
+        <Coord2D x="29" y="12" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="12">
+      <Neighbours>
+        <Coord2D x="29" y="11" />
+        <Coord2D x="29" y="13" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="12" Section="东四十条" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="13">
+      <Neighbours>
+        <Coord2D x="29" y="12" />
+        <Coord2D x="29" y="14" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="13" Section="东四十条" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="14">
+      <Neighbours>
+        <Coord2D x="29" y="13" />
+        <Coord2D x="29" y="15" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="14" Section="东四十条" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="15">
+      <Neighbours>
+        <Coord2D x="29" y="14" />
+        <Coord2D x="29" y="16" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="15" Section="东四十条" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="16">
+      <Neighbours>
+        <Coord2D x="29" y="15" />
+        <Coord2D x="29" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="17">
+      <Neighbours>
+        <Coord2D x="28" y="17" />
+        <Coord2D x="30" y="17" />
+        <Coord2D x="29" y="16" />
+        <Coord2D x="29" y="18" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="11">
+      <Neighbours>
+        <Coord2D x="12" y="10" />
+        <Coord2D x="12" y="12" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="12" y="12">
+      <Neighbours>
+        <Coord2D x="12" y="11" />
+        <Coord2D x="12" y="13" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="12" Section="中关村大街" BasePrice="1200" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="13">
+      <Neighbours>
+        <Coord2D x="12" y="12" />
+        <Coord2D x="12" y="14" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="13" Section="中关村大街" BasePrice="1200" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="14">
+      <Neighbours>
+        <Coord2D x="12" y="13" />
+        <Coord2D x="12" y="15" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="14" Section="中关村大街" BasePrice="1200" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="15">
+      <Neighbours>
+        <Coord2D x="12" y="14" />
+        <Coord2D x="12" y="16" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="15" Section="中关村大街" BasePrice="1200" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="16">
+      <Neighbours>
+        <Coord2D x="12" y="15" />
+        <Coord2D x="12" y="17" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="12" y="17">
+      <Neighbours>
+        <Coord2D x="11" y="17" />
+        <Coord2D x="13" y="17" />
+        <Coord2D x="12" y="16" />
+        <Coord2D x="12" y="18" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="7" y="17">
+      <Neighbours>
+        <Coord2D x="8" y="17" />
+        <Coord2D x="7" y="18" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="8" y="17">
+      <Neighbours>
+        <Coord2D x="7" y="17" />
+        <Coord2D x="9" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="8" y="16" Section="颐和园路" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="9" y="17">
+      <Neighbours>
+        <Coord2D x="8" y="17" />
+        <Coord2D x="10" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="9" y="16" Section="颐和园路" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="10" y="17">
+      <Neighbours>
+        <Coord2D x="9" y="17" />
+        <Coord2D x="11" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="10" y="16" Section="颐和园路" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="11" y="17">
+      <Neighbours>
+        <Coord2D x="10" y="17" />
+        <Coord2D x="12" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="11" y="16" Section="颐和园路" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="13" y="17">
+      <Neighbours>
+        <Coord2D x="12" y="17" />
+        <Coord2D x="14" y="17" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="14" y="17">
+      <Neighbours>
+        <Coord2D x="13" y="17" />
+        <Coord2D x="15" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="14" y="16" Section="德胜门" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="15" y="17">
+      <Neighbours>
+        <Coord2D x="14" y="17" />
+        <Coord2D x="16" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="15" y="16" Section="德胜门" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="16" y="17">
+      <Neighbours>
+        <Coord2D x="15" y="17" />
+        <Coord2D x="17" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="16" y="16" Section="德胜门" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="17">
+      <Neighbours>
+        <Coord2D x="17" y="17" />
+        <Coord2D x="19" y="17" />
+        <Coord2D x="18" y="18" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="19" y="17">
+      <Neighbours>
+        <Coord2D x="18" y="17" />
+        <Coord2D x="20" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="19" y="16" Section="鼓楼大街" BasePrice="1300" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="20" y="17">
+      <Neighbours>
+        <Coord2D x="19" y="17" />
+        <Coord2D x="21" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="20" y="16" Section="鼓楼大街" BasePrice="1300" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="21" y="17">
+      <Neighbours>
+        <Coord2D x="20" y="17" />
+        <Coord2D x="22" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="21" y="16" Section="鼓楼大街" BasePrice="1300" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="22" y="17">
+      <Neighbours>
+        <Coord2D x="21" y="17" />
+        <Coord2D x="23" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="22" y="16" Section="鼓楼大街" BasePrice="1300" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="17">
+      <Neighbours>
+        <Coord2D x="22" y="17" />
+        <Coord2D x="24" y="17" />
+        <Coord2D x="23" y="18" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="25" y="17">
+      <Neighbours>
+        <Coord2D x="24" y="17" />
+        <Coord2D x="26" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="25" y="16" Section="朝阳门" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="26" y="17">
+      <Neighbours>
+        <Coord2D x="25" y="17" />
+        <Coord2D x="27" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="26" y="16" Section="朝阳门" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="27" y="17">
+      <Neighbours>
+        <Coord2D x="26" y="17" />
+        <Coord2D x="28" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="27" y="16" Section="朝阳门" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="28" y="17">
+      <Neighbours>
+        <Coord2D x="27" y="17" />
+        <Coord2D x="29" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="32" y="17">
+      <Neighbours>
+        <Coord2D x="31" y="17" />
+        <Coord2D x="33" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="32" y="16" Section="东直门路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="33" y="17">
+      <Neighbours>
+        <Coord2D x="32" y="17" />
+        <Coord2D x="34" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="33" y="16" Section="东直门路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="34" y="17">
+      <Neighbours>
+        <Coord2D x="33" y="17" />
+        <Coord2D x="34" y="18" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="7" y="23">
+      <Neighbours>
+        <Coord2D x="8" y="23" />
+        <Coord2D x="7" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="8" y="23">
+      <Neighbours>
+        <Coord2D x="7" y="23" />
+        <Coord2D x="9" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="8" y="24" Section="石景山路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="9" y="23">
+      <Neighbours>
+        <Coord2D x="8" y="23" />
+        <Coord2D x="10" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="9" y="24" Section="石景山路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="10" y="23">
+      <Neighbours>
+        <Coord2D x="9" y="23" />
+        <Coord2D x="11" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="10" y="24" Section="石景山路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="11" y="23">
+      <Neighbours>
+        <Coord2D x="10" y="23" />
+        <Coord2D x="12" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="11" y="24" Section="石景山路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="23">
+      <Neighbours>
+        <Coord2D x="11" y="23" />
+        <Coord2D x="13" y="23" />
+        <Coord2D x="12" y="22" />
+        <Coord2D x="12" y="24" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="13" y="23">
+      <Neighbours>
+        <Coord2D x="12" y="23" />
+        <Coord2D x="14" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="14" y="23">
+      <Neighbours>
+        <Coord2D x="13" y="23" />
+        <Coord2D x="15" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="14" y="24" Section="长安街西段" BasePrice="2000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="15" y="23">
+      <Neighbours>
+        <Coord2D x="14" y="23" />
+        <Coord2D x="16" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="15" y="24" Section="长安街西段" BasePrice="2000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="16" y="23">
+      <Neighbours>
+        <Coord2D x="15" y="23" />
+        <Coord2D x="17" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="16" y="24" Section="长安街西段" BasePrice="2000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="23">
+      <Neighbours>
+        <Coord2D x="16" y="23" />
+        <Coord2D x="18" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="23">
+      <Neighbours>
+        <Coord2D x="17" y="23" />
+        <Coord2D x="19" y="23" />
+        <Coord2D x="18" y="22" />
+        <Coord2D x="18" y="24" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="19" y="23">
+      <Neighbours>
+        <Coord2D x="18" y="23" />
+        <Coord2D x="20" y="23" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="20" y="23">
+      <Neighbours>
+        <Coord2D x="19" y="23" />
+        <Coord2D x="21" y="23" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="21" y="23">
+      <Neighbours>
+        <Coord2D x="20" y="23" />
+        <Coord2D x="22" y="23" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="22" y="23">
+      <Neighbours>
+        <Coord2D x="21" y="23" />
+        <Coord2D x="23" y="23" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="23" y="23">
+      <Neighbours>
+        <Coord2D x="22" y="23" />
+        <Coord2D x="24" y="23" />
+        <Coord2D x="23" y="22" />
+        <Coord2D x="23" y="24" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="23">
+      <Neighbours>
+        <Coord2D x="23" y="23" />
+        <Coord2D x="25" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="25" y="23">
+      <Neighbours>
+        <Coord2D x="24" y="23" />
+        <Coord2D x="26" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="25" y="24" Section="长安街东段" BasePrice="2000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="26" y="23">
+      <Neighbours>
+        <Coord2D x="25" y="23" />
+        <Coord2D x="27" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="26" y="24" Section="长安街东段" BasePrice="2000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="27" y="23">
+      <Neighbours>
+        <Coord2D x="26" y="23" />
+        <Coord2D x="28" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="27" y="24" Section="长安街东段" BasePrice="2000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="28" y="23">
+      <Neighbours>
+        <Coord2D x="27" y="23" />
+        <Coord2D x="29" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="23">
+      <Neighbours>
+        <Coord2D x="28" y="23" />
+        <Coord2D x="30" y="23" />
+        <Coord2D x="29" y="22" />
+        <Coord2D x="29" y="24" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="31" y="23">
+      <Neighbours>
+        <Coord2D x="30" y="23" />
+        <Coord2D x="32" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="31" y="24" Section="建国门路" BasePrice="1600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="32" y="23">
+      <Neighbours>
+        <Coord2D x="31" y="23" />
+        <Coord2D x="33" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="32" y="24" Section="建国门路" BasePrice="1600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="33" y="23">
+      <Neighbours>
+        <Coord2D x="32" y="23" />
+        <Coord2D x="34" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="33" y="24" Section="建国门路" BasePrice="1600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="34" y="23">
+      <Neighbours>
+        <Coord2D x="33" y="23" />
+        <Coord2D x="34" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="7" y="18">
+      <Neighbours>
+        <Coord2D x="7" y="17" />
+        <Coord2D x="7" y="19" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="6" y="18" Section="紫竹院" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="7" y="19">
+      <Neighbours>
+        <Coord2D x="7" y="18" />
+        <Coord2D x="7" y="20" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="6" y="19" Section="紫竹院" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="7" y="20">
+      <Neighbours>
+        <Coord2D x="7" y="19" />
+        <Coord2D x="7" y="21" />
+      </Neighbours>
+      <GameplayObjects>
+        <FreeCard />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="7" y="21">
+      <Neighbours>
+        <Coord2D x="7" y="20" />
+        <Coord2D x="7" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="6" y="21" Section="玉泉路" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="7" y="22">
+      <Neighbours>
+        <Coord2D x="7" y="21" />
+        <Coord2D x="7" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="6" y="22" Section="玉泉路" BasePrice="400" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="18">
+      <Neighbours>
+        <Coord2D x="12" y="17" />
+        <Coord2D x="12" y="19" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="18" Section="西直门路" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="19">
+      <Neighbours>
+        <Coord2D x="12" y="18" />
+        <Coord2D x="12" y="20" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="19" Section="西直门路" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="20">
+      <Neighbours>
+        <Coord2D x="12" y="19" />
+        <Coord2D x="12" y="21" />
+      </Neighbours>
+      <GameplayObjects>
+        <FreeCard />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="21">
+      <Neighbours>
+        <Coord2D x="12" y="20" />
+        <Coord2D x="12" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="21" Section="金融街" BasePrice="1800" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="22">
+      <Neighbours>
+        <Coord2D x="12" y="21" />
+        <Coord2D x="12" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="22" Section="金融街" BasePrice="1800" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="18">
+      <Neighbours>
+        <Coord2D x="18" y="17" />
+        <Coord2D x="18" y="19" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="18" Section="西四大街" BasePrice="1500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="19">
+      <Neighbours>
+        <Coord2D x="18" y="18" />
+        <Coord2D x="18" y="20" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="19" Section="西四大街" BasePrice="1500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="20">
+      <Neighbours>
+        <Coord2D x="18" y="19" />
+        <Coord2D x="18" y="21" />
+      </Neighbours>
+      <GameplayObjects>
+        <FreeCard />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="21">
+      <Neighbours>
+        <Coord2D x="18" y="20" />
+        <Coord2D x="18" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="21" Section="西单大街" BasePrice="1900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="22">
+      <Neighbours>
+        <Coord2D x="18" y="21" />
+        <Coord2D x="18" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="22" Section="西单大街" BasePrice="1900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="18">
+      <Neighbours>
+        <Coord2D x="23" y="17" />
+        <Coord2D x="23" y="19" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="18" Section="北新桥" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="19">
+      <Neighbours>
+        <Coord2D x="23" y="18" />
+        <Coord2D x="23" y="20" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="19" Section="北新桥" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="20">
+      <Neighbours>
+        <Coord2D x="23" y="19" />
+        <Coord2D x="23" y="21" />
+      </Neighbours>
+      <GameplayObjects>
+        <FreeCard />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="21">
+      <Neighbours>
+        <Coord2D x="23" y="20" />
+        <Coord2D x="23" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="21" Section="东单大街" BasePrice="1600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="24">
+      <Neighbours>
+        <Coord2D x="12" y="23" />
+        <Coord2D x="12" y="25" />
+      </Neighbours>
+      <GameplayObjects>
+        <Bank />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="25">
+      <Neighbours>
+        <Coord2D x="12" y="24" />
+        <Coord2D x="12" y="26" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="25" Section="广安门大街" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="26">
+      <Neighbours>
+        <Coord2D x="12" y="25" />
+        <Coord2D x="12" y="27" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="26" Section="广安门大街" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="27">
+      <Neighbours>
+        <Coord2D x="12" y="26" />
+        <Coord2D x="12" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="13" y="27" Section="广安门大街" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="28">
+      <Neighbours>
+        <Coord2D x="12" y="27" />
+        <Coord2D x="12" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="12" y="29">
+      <Neighbours>
+        <Coord2D x="13" y="29" />
+        <Coord2D x="12" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="13" y="29">
+      <Neighbours>
+        <Coord2D x="12" y="29" />
+        <Coord2D x="14" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="14" y="29">
+      <Neighbours>
+        <Coord2D x="13" y="29" />
+        <Coord2D x="15" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="14" y="28" Section="永定门路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="15" y="29">
+      <Neighbours>
+        <Coord2D x="14" y="29" />
+        <Coord2D x="16" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="15" y="28" Section="永定门路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="16" y="29">
+      <Neighbours>
+        <Coord2D x="15" y="29" />
+        <Coord2D x="17" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="16" y="28" Section="永定门路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="17" y="29">
+      <Neighbours>
+        <Coord2D x="16" y="29" />
+        <Coord2D x="18" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="29">
+      <Neighbours>
+        <Coord2D x="17" y="29" />
+        <Coord2D x="19" y="29" />
+        <Coord2D x="18" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="19" y="29">
+      <Neighbours>
+        <Coord2D x="18" y="29" />
+        <Coord2D x="20" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="19" y="28" Section="前门大街" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="20" y="29">
+      <Neighbours>
+        <Coord2D x="19" y="29" />
+        <Coord2D x="21" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="20" y="28" Section="前门大街" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="21" y="29">
+      <Neighbours>
+        <Coord2D x="20" y="29" />
+        <Coord2D x="22" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="21" y="28" Section="前门大街" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="22" y="29">
+      <Neighbours>
+        <Coord2D x="21" y="29" />
+        <Coord2D x="23" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="22" y="28" Section="前门大街" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="29">
+      <Neighbours>
+        <Coord2D x="22" y="29" />
+        <Coord2D x="24" y="29" />
+        <Coord2D x="23" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="24" y="29">
+      <Neighbours>
+        <Coord2D x="23" y="29" />
+        <Coord2D x="25" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="25" y="29">
+      <Neighbours>
+        <Coord2D x="24" y="29" />
+        <Coord2D x="26" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="25" y="28" Section="天坛路" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="26" y="29">
+      <Neighbours>
+        <Coord2D x="25" y="29" />
+        <Coord2D x="27" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="26" y="28" Section="天坛路" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="27" y="29">
+      <Neighbours>
+        <Coord2D x="26" y="29" />
+        <Coord2D x="28" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="27" y="28" Section="天坛路" BasePrice="900" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="28" y="29">
+      <Neighbours>
+        <Coord2D x="27" y="29" />
+        <Coord2D x="29" y="29" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="29" y="29">
+      <Neighbours>
+        <Coord2D x="28" y="29" />
+        <Coord2D x="29" y="28" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="29" y="24">
+      <Neighbours>
+        <Coord2D x="29" y="23" />
+        <Coord2D x="29" y="25" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="25">
+      <Neighbours>
+        <Coord2D x="29" y="24" />
+        <Coord2D x="29" y="26" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="25" Section="劲松路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="26">
+      <Neighbours>
+        <Coord2D x="29" y="25" />
+        <Coord2D x="29" y="27" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="26" Section="劲松路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="27">
+      <Neighbours>
+        <Coord2D x="29" y="26" />
+        <Coord2D x="29" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="27" Section="劲松路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="28">
+      <Neighbours>
+        <Coord2D x="29" y="27" />
+        <Coord2D x="29" y="29" />
+      </Neighbours>
+      <GameplayObjects />
+    </Grid>
+    <Grid x="34" y="18">
+      <Neighbours>
+        <Coord2D x="34" y="17" />
+        <Coord2D x="34" y="19" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="35" y="18" Section="团结湖" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="34" y="19">
+      <Neighbours>
+        <Coord2D x="34" y="18" />
+        <Coord2D x="34" y="20" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="35" y="19" Section="团结湖" BasePrice="600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="34" y="20">
+      <Neighbours>
+        <Coord2D x="34" y="19" />
+        <Coord2D x="34" y="21" />
+      </Neighbours>
+      <GameplayObjects>
+        <FreeCard />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="34" y="21">
+      <Neighbours>
+        <Coord2D x="34" y="20" />
+        <Coord2D x="34" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="35" y="21" Section="大望路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="34" y="22">
+      <Neighbours>
+        <Coord2D x="34" y="21" />
+        <Coord2D x="34" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="35" y="22" Section="大望路" BasePrice="500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="19">
+      <Neighbours>
+        <Coord2D x="29" y="18" />
+        <Coord2D x="29" y="20" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="19" Section="三里屯" BasePrice="1500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="20">
+      <Neighbours>
+        <Coord2D x="29" y="19" />
+        <Coord2D x="29" y="21" />
+      </Neighbours>
+      <GameplayObjects>
+        <FreeCard />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="24">
+      <Neighbours>
+        <Coord2D x="18" y="23" />
+        <Coord2D x="18" y="25" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="25">
+      <Neighbours>
+        <Coord2D x="18" y="24" />
+        <Coord2D x="18" y="26" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="25" Section="牛街" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="26">
+      <Neighbours>
+        <Coord2D x="18" y="25" />
+        <Coord2D x="18" y="27" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="26" Section="牛街" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="27">
+      <Neighbours>
+        <Coord2D x="18" y="26" />
+        <Coord2D x="18" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="17" y="27" Section="牛街" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="18" y="28">
+      <Neighbours>
+        <Coord2D x="18" y="27" />
+        <Coord2D x="18" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <CardShop />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="24">
+      <Neighbours>
+        <Coord2D x="23" y="23" />
+        <Coord2D x="23" y="25" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="Player" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="25">
+      <Neighbours>
+        <Coord2D x="23" y="24" />
+        <Coord2D x="23" y="26" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="25" Section="珠市口路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="26">
+      <Neighbours>
+        <Coord2D x="23" y="25" />
+        <Coord2D x="23" y="27" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="26" Section="珠市口路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="27">
+      <Neighbours>
+        <Coord2D x="23" y="26" />
+        <Coord2D x="23" y="28" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="27" Section="珠市口路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="28">
+      <Neighbours>
+        <Coord2D x="23" y="27" />
+        <Coord2D x="23" y="29" />
+      </Neighbours>
+      <GameplayObjects>
+        <EventContainer type="World" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="23" y="22">
+      <Neighbours>
+        <Coord2D x="23" y="21" />
+        <Coord2D x="23" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="24" y="22" Section="东单大街" BasePrice="1600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="30" y="23">
+      <Neighbours>
+        <Coord2D x="29" y="23" />
+        <Coord2D x="31" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="30" y="24" Section="建国门路" BasePrice="1600" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="30" y="17">
+      <Neighbours>
+        <Coord2D x="29" y="17" />
+        <Coord2D x="31" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="30" y="16" Section="东直门路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="18">
+      <Neighbours>
+        <Coord2D x="29" y="17" />
+        <Coord2D x="29" y="19" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="18" Section="三里屯" BasePrice="1500" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="31" y="17">
+      <Neighbours>
+        <Coord2D x="30" y="17" />
+        <Coord2D x="32" y="17" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="31" y="16" Section="东直门路" BasePrice="700" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="22">
+      <Neighbours>
+        <Coord2D x="29" y="21" />
+        <Coord2D x="29" y="23" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="22" Section="秀水街" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+    <Grid x="29" y="21">
+      <Neighbours>
+        <Coord2D x="29" y="20" />
+        <Coord2D x="29" y="22" />
+      </Neighbours>
+      <GameplayObjects>
+        <Estate x="28" y="21" Section="秀水街" BasePrice="1000" Level="0" OwnerID="-1" />
+      </GameplayObjects>
+    </Grid>
+  </Grids>
+</GameLevel>

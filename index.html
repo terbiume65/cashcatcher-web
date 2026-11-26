@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#120d18" />
+  <title>大家来抢钱 · 网页复刻版</title>
+  <link rel="icon" href="favicon.png" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="boot" class="boot">
+      <div class="boot-logo">大家来抢钱</div>
+      <div class="boot-sub">高清网页复刻版</div>
+      <div class="boot-bar"><span id="boot-progress"></span></div>
+      <div id="boot-text" class="boot-text">正在读取本地游戏资源……</div>
+    </div>
+
+    <!-- Title -->
+    <section id="screen-title" class="screen title-screen hidden">
+      <div class="title-art"></div>
+      <div class="title-vignette"></div>
+      <div class="title-content">
+        <div class="title-kicker">REDWING GAMES · 2011 / 2026 WEB PORT</div>
+        <div class="title-tagline">高清网页复刻版 <span>·</span> 买地 · 炒股 · 抢钱</div>
+        <div class="title-menu">
+          <button class="btn btn-gold btn-lg" id="btn-new">开始游戏</button>
+          <button class="btn btn-dark btn-lg hidden" id="btn-continue">继续游戏</button>
+          <button class="btn btn-ghost" id="btn-howto">玩法说明</button>
+          <button class="btn btn-ghost" id="btn-title-settings">设置</button>
+        </div>
+        <div class="title-note">使用你本地的 IPA 原版素材构建 · 仅供个人游玩</div>
+      </div>
+      <div class="title-characters" id="title-characters"></div>
+    </section>
+
+    <!-- Setup -->
+    <section id="screen-setup" class="screen setup-screen hidden">
+      <div class="setup-bg"></div>
+      <div class="setup-shell">
+        <header class="setup-head">
+          <div class="setup-brand">大家来抢钱 <span>设置</span></div>
+          <div class="stepper">
+            <div class="step active" data-step="1"><b>1</b><span>角色</span></div>
+            <div class="step" data-step="2"><b>2</b><span>地图</span></div>
+            <div class="step" data-step="3"><b>3</b><span>规则</span></div>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="setup-home">返回首页</button>
+        </header>
+
+        <div class="setup-body">
+          <section class="setup-page" data-page="1">
+            <div class="page-heading">
+              <h2>选择游戏角色</h2>
+              <p>点击角色卡片切换：玩家 → 电脑 → 关闭。至少需要 2 名角色。</p>
+            </div>
+            <div id="character-grid" class="character-grid"></div>
+            <div class="setup-tip">
+              <span class="dot"></span> 本地同机多人：把多个角色设为「玩家」即可轮流操作。
+            </div>
+          </section>
+
+          <section class="setup-page hidden" data-page="2">
+            <div class="page-heading">
+              <h2>选择游玩地图</h2>
+              <p>全部 16 张原版地图已解锁。地图数据直接读取自 IPA 内的 XML。</p>
+            </div>
+            <div class="map-tabs" id="map-tabs">
+              <button data-cat="classic" class="active">经典</button>
+              <button data-cat="plus">进阶</button>
+              <button data-cat="quick">快速</button>
+              <button data-cat="all">全部</button>
+            </div>
+            <div id="map-grid" class="map-grid"></div>
+          </section>
+
+          <section class="setup-page hidden" data-page="3">
+            <div class="page-heading">
+              <h2>设置游戏模式</h2>
+              <p>选择胜利条件、初始资金与游戏速度。</p>
+            </div>
+            <div class="rules-wrap">
+              <div class="rule-block">
+                <div class="rule-title">胜利条件</div>
+                <div class="mode-grid" id="mode-grid"></div>
+              </div>
+              <div class="rule-block">
+                <div class="rule-title">初始资金</div>
+                <div class="choice-row" id="cash-choices"></div>
+              </div>
+              <div class="rule-block" id="rule-target">
+                <div class="rule-title">胜利资产目标 <small>现金 + 存款</small></div>
+                <div class="choice-row" id="target-choices"></div>
+              </div>
+              <div class="rule-block hidden" id="rule-months">
+                <div class="rule-title">限定时间</div>
+                <div class="choice-row" id="month-choices"></div>
+              </div>
+              <div class="rule-block">
+                <div class="rule-title">游戏速度</div>
+                <div class="choice-row" id="speed-choices"></div>
+              </div>
+              <div class="rule-summary" id="rule-summary"></div>
+            </div>
+          </section>
+        </div>
+
+        <footer class="setup-foot">
+          <button class="btn btn-dark" id="setup-back">上一步</button>
+          <div class="setup-hint" id="setup-hint"></div>
+          <button class="btn btn-gold" id="setup-next">下一步</button>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Game -->
+    <section id="screen-game" class="screen game-screen hidden">
+      <canvas id="board"></canvas>
+      <div class="game-top">
+        <div class="player-panel" id="current-panel"></div>
+        <div class="players-strip" id="players-strip"></div>
+        <div class="date-panel" id="date-panel"></div>
+      </div>
+
+      <div class="game-left">
+        <div class="log-panel" id="log-panel"></div>
+      </div>
+
+      <div class="turn-banner" id="turn-banner"></div>
+      <div class="toast-stack" id="toast-stack"></div>
+
+      <div class="game-bottom">
+        <div class="hand-wrap">
+          <button class="icon-btn" id="btn-cards" title="我的卡片">
+            <img src="assets/art/UI/Hud/Card.png" alt="" />
+            <span class="badge" id="card-count">0</span>
+          </button>
+          <div class="hand-strip" id="hand-strip"></div>
+        </div>
+        <div class="action-cluster">
+          <div class="mini-actions">
+            <button class="icon-btn" id="btn-stock" title="股票市场"><img src="assets/art/UI/Hud/stockbutton.png" alt="" /></button>
+            <button class="icon-btn" id="btn-detail" title="玩家财产"><img src="assets/art/UI/Hud/Finance.png" alt="" /></button>
+            <button class="icon-btn" id="btn-fit" title="查看全图"><span>全图</span></button>
+            <button class="icon-btn" id="btn-menu" title="菜单"><img src="assets/art/UI/Hud/Options.png" alt="" /></button>
+          </div>
+          <button class="roll-btn" id="btn-roll">
+            <span class="roll-dice">🎲</span>
+            <span class="roll-label">掷骰子</span>
+          </button>
+          <button class="btn btn-gold btn-end hidden" id="btn-end">结束回合</button>
+          <div class="dice-pair" id="dice-pair"></div>
+        </div>
+      </div>
+
+      <div class="hover-tip hidden" id="hover-tip"></div>
+      <div class="prompt-cancel hidden" id="prompt-cancel"><button class="btn btn-dark btn-sm">取消</button></div>
+    </section>
+
+    <div class="modal-root hidden" id="modal-root">
+      <div class="modal-backdrop" id="modal-backdrop"></div>
+      <div class="modal-host" id="modal-host"></div>
+    </div>
+    <div class="fatal hidden" id="fatal"></div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
